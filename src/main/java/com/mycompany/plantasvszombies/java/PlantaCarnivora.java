@@ -1,13 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package com.mycompany.plantasvszombies.java;
 
-/**
- *
- * @author andre
- */
-public class PlantaCarnivora {
-    
+public class PlantaCarnivora extends Plantas {
+
+    public PlantaCarnivora(int x, int y) {
+        super(100, 100, x, y, 150, 5, 1);
+    }
+
+    public void comer() {
+        System.out.println("La Planta Carnivora se come un zombie");
+    }
 }

@@ -1,13 +1,53 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package com.mycompany.plantasvszombies.java;
 
-/**
- *
- * @author andre
- */
 public class Tablero {
-    
+
+    private int filas;
+    private int columnas;
+
+    private Plantas[][] plantas;
+    private Zombies[][] zombies;
+
+    public Tablero(int f, int c) {
+        this.filas = f;
+        this.columnas = c;
+
+        this.plantas = new Plantas[f][c];
+        this.zombies = new Zombies[f][c];
+    }
+
+    public boolean colocarPlanta(Plantas planta) {
+        int x = planta.getPosicionX();
+        int y = planta.getPosicionY();
+
+        if (x >= 0 && x < filas && y >= 0 && y < columnas) {
+            if (plantas[x][y] == null) {
+                plantas[x][y] = planta;
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    public void quitarPlanta(int x, int y) {
+        if (x >= 0 && x < filas && y >= 0 && y < columnas) {
+            plantas[x][y] = null;
+        }
+    }
+
+    public void agregarZombie(Zombies zombie) {
+        int x = zombie.getPosicionX();
+        int y = zombie.getPosicionY();
+
+        if (x >= 0 && x < filas && y >= 0 && y < columnas) {
+            zombies[x][y] = zombie;
+        }
+    }
+
+    public void actualizar() {
+        System.out.println("El tablero se actualiza");
+    }
 }
+

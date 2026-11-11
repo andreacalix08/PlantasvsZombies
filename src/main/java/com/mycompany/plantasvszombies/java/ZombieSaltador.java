@@ -1,13 +1,15 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-package com.mycompany.plantasvszombies.java;
 
-/**
- *
- * @author andre
- */
-public class ZombieSaltador {
-    
+package com.mycompany.plantasvszombies.java;
+public class ZombieSaltador extends Zombies {
+
+    private int alcance;
+
+    public ZombieSaltador(int x, int y) {
+        super(100, 20, x, y, 1, 0.10);
+        this.alcance = 2;
+    }
+
+    public void saltar() {
+        System.out.println("El Zombie Saltador salta " + this.alcance + " casillas");
+    }
 }

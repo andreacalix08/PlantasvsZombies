@@ -1,13 +1,8 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-package com.mycompany.plantasvszombies.java;
 
-/**
- *
- * @author andre
- */
-public class ZombieCaracono {
-    
+package com.mycompany.plantasvszombies.java;
+public class ZombieCaracono extends Zombies {
+
+    public ZombieCaracono(int x, int y) {
+        super(200, 20, x, y, 1, 0.30);
+    }
 }

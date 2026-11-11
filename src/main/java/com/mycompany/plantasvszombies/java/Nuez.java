@@ -1,13 +1,9 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package com.mycompany.plantasvszombies.java;
 
-/**
- *
- * @author andre
- */
-public class Nuez {
-    
+public class Nuez extends Plantas {
+
+    public Nuez(int x, int y) {
+        super(400, 0, x, y, 50, 5, 0);
+    }
 }
