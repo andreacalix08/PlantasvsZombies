@@ -41,5 +41,20 @@ public abstract class Entidad {
     public void atacar(Entidad objetivo) {
         objetivo.recibirDanio(this.danio);
     }
+    	
+    public int getPosicionX(){
+        return this.posicionX;
+    }
+    public void setPosicionX(int x){
+        this.posicionX = x;
+    }
+	
+    public int getPosicionY(){
+	return this.posicionY;
+    }
+    
+    public void setPosicionY(int y) {
+	this.posicionY = y;
+    }
 }
 
