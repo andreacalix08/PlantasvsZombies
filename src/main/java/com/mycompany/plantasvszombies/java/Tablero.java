@@ -1,5 +1,7 @@
-
 package com.mycompany.plantasvszombies.java;
+
+import java.util.List;
+import java.util.ArrayList;
 
 public class Tablero {
 
@@ -7,14 +9,14 @@ public class Tablero {
     private int columnas;
 
     private Plantas[][] plantas;
-    private Zombies[][] zombies;
+    private List<Zombies> zombies;
 
     public Tablero(int f, int c) {
         this.filas = f;
         this.columnas = c;
 
         this.plantas = new Plantas[f][c];
-        this.zombies = new Zombies[f][c];
+        this.zombies = new ArrayList<>();
     }
 
     public boolean colocarPlanta(Plantas planta) {
@@ -42,8 +44,12 @@ public class Tablero {
         int y = zombie.getPosicionY();
 
         if (x >= 0 && x < filas && y >= 0 && y < columnas) {
-            zombies[x][y] = zombie;
+            zombies.add(zombie);
         }
+    }
+    
+    public List<Zombies> getZombies() {
+        return zombies;
     }
 
     public void actualizar() {

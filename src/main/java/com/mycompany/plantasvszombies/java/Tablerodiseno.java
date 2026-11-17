@@ -21,21 +21,1188 @@ public class Tablerodiseno extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        c_4_8 = new javax.swing.JPanel();
+        c_4_7 = new javax.swing.JPanel();
+        c_4_6 = new javax.swing.JPanel();
+        c_4_5 = new javax.swing.JPanel();
+        c_4_4 = new javax.swing.JPanel();
+        c_4_3 = new javax.swing.JPanel();
+        c_4_2 = new javax.swing.JPanel();
+        c_4_1 = new javax.swing.JPanel();
+        c_4_0 = new javax.swing.JPanel();
+        c_3_8 = new javax.swing.JPanel();
+        c_3_7 = new javax.swing.JPanel();
+        c_3_6 = new javax.swing.JPanel();
+        c_3_5 = new javax.swing.JPanel();
+        c_3_4 = new javax.swing.JPanel();
+        c_3_3 = new javax.swing.JPanel();
+        c_3_2 = new javax.swing.JPanel();
+        c_3_1 = new javax.swing.JPanel();
+        c_3_0 = new javax.swing.JPanel();
+        c_2_8 = new javax.swing.JPanel();
+        c_2_7 = new javax.swing.JPanel();
+        c_2_6 = new javax.swing.JPanel();
+        c_2_5 = new javax.swing.JPanel();
+        c_2_4 = new javax.swing.JPanel();
+        c_2_3 = new javax.swing.JPanel();
+        c_2_2 = new javax.swing.JPanel();
+        c_2_1 = new javax.swing.JPanel();
+        c_2_0 = new javax.swing.JPanel();
+        c_1_8 = new javax.swing.JPanel();
+        c_1_7 = new javax.swing.JPanel();
+        c_1_6 = new javax.swing.JPanel();
+        c_1_5 = new javax.swing.JPanel();
+        c_1_4 = new javax.swing.JPanel();
+        c_1_3 = new javax.swing.JPanel();
+        c_1_2 = new javax.swing.JPanel();
+        c_1_1 = new javax.swing.JPanel();
+        c_1_0 = new javax.swing.JPanel();
+        c_0_8 = new javax.swing.JPanel();
+        c_0_7 = new javax.swing.JPanel();
+        c_0_6 = new javax.swing.JPanel();
+        c_0_5 = new javax.swing.JPanel();
+        c_0_4 = new javax.swing.JPanel();
+        c_0_3 = new javax.swing.JPanel();
+        c_0_2 = new javax.swing.JPanel();
+        c_0_1 = new javax.swing.JPanel();
+        c_0_0 = new javax.swing.JPanel();
+        imagenFondo = new javax.swing.JLabel();
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setPreferredSize(new java.awt.Dimension(1400, 600));
+        setSize(new java.awt.Dimension(1400, 600));
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        c_4_8.setOpaque(false);
+        c_4_8.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_8.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_8MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_8Layout = new javax.swing.GroupLayout(c_4_8);
+        c_4_8.setLayout(c_4_8Layout);
+        c_4_8Layout.setHorizontalGroup(
+            c_4_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
         );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+        c_4_8Layout.setVerticalGroup(
+            c_4_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
         );
+
+        getContentPane().add(c_4_8, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 480, -1, -1));
+
+        c_4_7.setOpaque(false);
+        c_4_7.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_7.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_7MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_7Layout = new javax.swing.GroupLayout(c_4_7);
+        c_4_7.setLayout(c_4_7Layout);
+        c_4_7Layout.setHorizontalGroup(
+            c_4_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_7Layout.setVerticalGroup(
+            c_4_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_7, new org.netbeans.lib.awtextra.AbsoluteConstraints(820, 480, -1, -1));
+
+        c_4_6.setOpaque(false);
+        c_4_6.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_6.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_6MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_6Layout = new javax.swing.GroupLayout(c_4_6);
+        c_4_6.setLayout(c_4_6Layout);
+        c_4_6Layout.setHorizontalGroup(
+            c_4_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_6Layout.setVerticalGroup(
+            c_4_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(740, 480, -1, -1));
+
+        c_4_5.setOpaque(false);
+        c_4_5.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_5.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_5MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_5Layout = new javax.swing.GroupLayout(c_4_5);
+        c_4_5.setLayout(c_4_5Layout);
+        c_4_5Layout.setHorizontalGroup(
+            c_4_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_5Layout.setVerticalGroup(
+            c_4_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_5, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 480, -1, -1));
+
+        c_4_4.setOpaque(false);
+        c_4_4.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_4.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_4MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_4Layout = new javax.swing.GroupLayout(c_4_4);
+        c_4_4.setLayout(c_4_4Layout);
+        c_4_4Layout.setHorizontalGroup(
+            c_4_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_4Layout.setVerticalGroup(
+            c_4_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_4, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 480, -1, -1));
+
+        c_4_3.setOpaque(false);
+        c_4_3.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_3.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_3MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_3Layout = new javax.swing.GroupLayout(c_4_3);
+        c_4_3.setLayout(c_4_3Layout);
+        c_4_3Layout.setHorizontalGroup(
+            c_4_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_3Layout.setVerticalGroup(
+            c_4_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_3, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 480, -1, -1));
+
+        c_4_2.setOpaque(false);
+        c_4_2.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_2MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_2Layout = new javax.swing.GroupLayout(c_4_2);
+        c_4_2.setLayout(c_4_2Layout);
+        c_4_2Layout.setHorizontalGroup(
+            c_4_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_2Layout.setVerticalGroup(
+            c_4_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_2, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 480, -1, -1));
+
+        c_4_1.setOpaque(false);
+        c_4_1.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_1.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_1MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_1Layout = new javax.swing.GroupLayout(c_4_1);
+        c_4_1.setLayout(c_4_1Layout);
+        c_4_1Layout.setHorizontalGroup(
+            c_4_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_1Layout.setVerticalGroup(
+            c_4_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 480, -1, -1));
+
+        c_4_0.setOpaque(false);
+        c_4_0.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_4_0.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_4_0MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_4_0Layout = new javax.swing.GroupLayout(c_4_0);
+        c_4_0.setLayout(c_4_0Layout);
+        c_4_0Layout.setHorizontalGroup(
+            c_4_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_4_0Layout.setVerticalGroup(
+            c_4_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_4_0, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 480, -1, -1));
+
+        c_3_8.setOpaque(false);
+        c_3_8.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_8.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_8MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_8Layout = new javax.swing.GroupLayout(c_3_8);
+        c_3_8.setLayout(c_3_8Layout);
+        c_3_8Layout.setHorizontalGroup(
+            c_3_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_8Layout.setVerticalGroup(
+            c_3_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_8, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 380, -1, -1));
+
+        c_3_7.setOpaque(false);
+        c_3_7.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_7.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_7MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_7Layout = new javax.swing.GroupLayout(c_3_7);
+        c_3_7.setLayout(c_3_7Layout);
+        c_3_7Layout.setHorizontalGroup(
+            c_3_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_7Layout.setVerticalGroup(
+            c_3_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_7, new org.netbeans.lib.awtextra.AbsoluteConstraints(820, 380, -1, -1));
+
+        c_3_6.setOpaque(false);
+        c_3_6.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_6.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_6MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_6Layout = new javax.swing.GroupLayout(c_3_6);
+        c_3_6.setLayout(c_3_6Layout);
+        c_3_6Layout.setHorizontalGroup(
+            c_3_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_6Layout.setVerticalGroup(
+            c_3_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(740, 380, -1, -1));
+
+        c_3_5.setOpaque(false);
+        c_3_5.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_5.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_5MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_5Layout = new javax.swing.GroupLayout(c_3_5);
+        c_3_5.setLayout(c_3_5Layout);
+        c_3_5Layout.setHorizontalGroup(
+            c_3_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_5Layout.setVerticalGroup(
+            c_3_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_5, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 380, -1, -1));
+
+        c_3_4.setOpaque(false);
+        c_3_4.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_4.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_4MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_4Layout = new javax.swing.GroupLayout(c_3_4);
+        c_3_4.setLayout(c_3_4Layout);
+        c_3_4Layout.setHorizontalGroup(
+            c_3_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_4Layout.setVerticalGroup(
+            c_3_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_4, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 380, -1, -1));
+
+        c_3_3.setOpaque(false);
+        c_3_3.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_3.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_3MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_3Layout = new javax.swing.GroupLayout(c_3_3);
+        c_3_3.setLayout(c_3_3Layout);
+        c_3_3Layout.setHorizontalGroup(
+            c_3_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_3Layout.setVerticalGroup(
+            c_3_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_3, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 380, -1, -1));
+
+        c_3_2.setOpaque(false);
+        c_3_2.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_2MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_2Layout = new javax.swing.GroupLayout(c_3_2);
+        c_3_2.setLayout(c_3_2Layout);
+        c_3_2Layout.setHorizontalGroup(
+            c_3_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_2Layout.setVerticalGroup(
+            c_3_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_2, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 380, -1, -1));
+
+        c_3_1.setOpaque(false);
+        c_3_1.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_1.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_1MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_1Layout = new javax.swing.GroupLayout(c_3_1);
+        c_3_1.setLayout(c_3_1Layout);
+        c_3_1Layout.setHorizontalGroup(
+            c_3_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_1Layout.setVerticalGroup(
+            c_3_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 380, -1, -1));
+
+        c_3_0.setOpaque(false);
+        c_3_0.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_3_0.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_3_0MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_3_0Layout = new javax.swing.GroupLayout(c_3_0);
+        c_3_0.setLayout(c_3_0Layout);
+        c_3_0Layout.setHorizontalGroup(
+            c_3_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_3_0Layout.setVerticalGroup(
+            c_3_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_3_0, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 380, -1, -1));
+
+        c_2_8.setOpaque(false);
+        c_2_8.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_8.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_8MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_8Layout = new javax.swing.GroupLayout(c_2_8);
+        c_2_8.setLayout(c_2_8Layout);
+        c_2_8Layout.setHorizontalGroup(
+            c_2_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_8Layout.setVerticalGroup(
+            c_2_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_8, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 280, -1, -1));
+
+        c_2_7.setOpaque(false);
+        c_2_7.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_7.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_7MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_7Layout = new javax.swing.GroupLayout(c_2_7);
+        c_2_7.setLayout(c_2_7Layout);
+        c_2_7Layout.setHorizontalGroup(
+            c_2_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_7Layout.setVerticalGroup(
+            c_2_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_7, new org.netbeans.lib.awtextra.AbsoluteConstraints(820, 280, -1, -1));
+
+        c_2_6.setOpaque(false);
+        c_2_6.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_6.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_6MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_6Layout = new javax.swing.GroupLayout(c_2_6);
+        c_2_6.setLayout(c_2_6Layout);
+        c_2_6Layout.setHorizontalGroup(
+            c_2_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_6Layout.setVerticalGroup(
+            c_2_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(740, 280, -1, -1));
+
+        c_2_5.setOpaque(false);
+        c_2_5.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_5.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_5MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_5Layout = new javax.swing.GroupLayout(c_2_5);
+        c_2_5.setLayout(c_2_5Layout);
+        c_2_5Layout.setHorizontalGroup(
+            c_2_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_5Layout.setVerticalGroup(
+            c_2_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_5, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 280, -1, -1));
+
+        c_2_4.setOpaque(false);
+        c_2_4.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_4.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_4MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_4Layout = new javax.swing.GroupLayout(c_2_4);
+        c_2_4.setLayout(c_2_4Layout);
+        c_2_4Layout.setHorizontalGroup(
+            c_2_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_4Layout.setVerticalGroup(
+            c_2_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_4, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 280, -1, -1));
+
+        c_2_3.setOpaque(false);
+        c_2_3.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_3.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_3MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_3Layout = new javax.swing.GroupLayout(c_2_3);
+        c_2_3.setLayout(c_2_3Layout);
+        c_2_3Layout.setHorizontalGroup(
+            c_2_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_3Layout.setVerticalGroup(
+            c_2_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_3, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 280, -1, -1));
+
+        c_2_2.setOpaque(false);
+        c_2_2.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_2MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_2Layout = new javax.swing.GroupLayout(c_2_2);
+        c_2_2.setLayout(c_2_2Layout);
+        c_2_2Layout.setHorizontalGroup(
+            c_2_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_2Layout.setVerticalGroup(
+            c_2_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_2, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 280, -1, -1));
+
+        c_2_1.setOpaque(false);
+        c_2_1.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_1.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_1MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_1Layout = new javax.swing.GroupLayout(c_2_1);
+        c_2_1.setLayout(c_2_1Layout);
+        c_2_1Layout.setHorizontalGroup(
+            c_2_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_1Layout.setVerticalGroup(
+            c_2_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 280, -1, -1));
+
+        c_2_0.setOpaque(false);
+        c_2_0.setPreferredSize(new java.awt.Dimension(75, 95));
+        c_2_0.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_2_0MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_2_0Layout = new javax.swing.GroupLayout(c_2_0);
+        c_2_0.setLayout(c_2_0Layout);
+        c_2_0Layout.setHorizontalGroup(
+            c_2_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_2_0Layout.setVerticalGroup(
+            c_2_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 95, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_2_0, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 280, -1, -1));
+
+        c_1_8.setOpaque(false);
+        c_1_8.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_8.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_8MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_8Layout = new javax.swing.GroupLayout(c_1_8);
+        c_1_8.setLayout(c_1_8Layout);
+        c_1_8Layout.setHorizontalGroup(
+            c_1_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_8Layout.setVerticalGroup(
+            c_1_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_8, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 180, -1, -1));
+
+        c_1_7.setOpaque(false);
+        c_1_7.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_7.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_7MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_7Layout = new javax.swing.GroupLayout(c_1_7);
+        c_1_7.setLayout(c_1_7Layout);
+        c_1_7Layout.setHorizontalGroup(
+            c_1_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_7Layout.setVerticalGroup(
+            c_1_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_7, new org.netbeans.lib.awtextra.AbsoluteConstraints(820, 180, -1, -1));
+
+        c_1_6.setOpaque(false);
+        c_1_6.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_6.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_6MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_6Layout = new javax.swing.GroupLayout(c_1_6);
+        c_1_6.setLayout(c_1_6Layout);
+        c_1_6Layout.setHorizontalGroup(
+            c_1_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_6Layout.setVerticalGroup(
+            c_1_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(740, 180, -1, -1));
+
+        c_1_5.setOpaque(false);
+        c_1_5.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_5.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_5MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_5Layout = new javax.swing.GroupLayout(c_1_5);
+        c_1_5.setLayout(c_1_5Layout);
+        c_1_5Layout.setHorizontalGroup(
+            c_1_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_5Layout.setVerticalGroup(
+            c_1_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_5, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 180, -1, -1));
+
+        c_1_4.setOpaque(false);
+        c_1_4.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_4.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_4MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_4Layout = new javax.swing.GroupLayout(c_1_4);
+        c_1_4.setLayout(c_1_4Layout);
+        c_1_4Layout.setHorizontalGroup(
+            c_1_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_4Layout.setVerticalGroup(
+            c_1_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_4, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 180, -1, -1));
+
+        c_1_3.setOpaque(false);
+        c_1_3.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_3.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_3MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_3Layout = new javax.swing.GroupLayout(c_1_3);
+        c_1_3.setLayout(c_1_3Layout);
+        c_1_3Layout.setHorizontalGroup(
+            c_1_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_3Layout.setVerticalGroup(
+            c_1_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_3, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 180, -1, -1));
+
+        c_1_2.setOpaque(false);
+        c_1_2.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_2MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_2Layout = new javax.swing.GroupLayout(c_1_2);
+        c_1_2.setLayout(c_1_2Layout);
+        c_1_2Layout.setHorizontalGroup(
+            c_1_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_2Layout.setVerticalGroup(
+            c_1_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_2, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 180, -1, -1));
+
+        c_1_1.setOpaque(false);
+        c_1_1.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_1.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_1MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_1Layout = new javax.swing.GroupLayout(c_1_1);
+        c_1_1.setLayout(c_1_1Layout);
+        c_1_1Layout.setHorizontalGroup(
+            c_1_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_1Layout.setVerticalGroup(
+            c_1_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 180, -1, -1));
+
+        c_1_0.setOpaque(false);
+        c_1_0.setPreferredSize(new java.awt.Dimension(75, 90));
+        c_1_0.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_1_0MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_1_0Layout = new javax.swing.GroupLayout(c_1_0);
+        c_1_0.setLayout(c_1_0Layout);
+        c_1_0Layout.setHorizontalGroup(
+            c_1_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_1_0Layout.setVerticalGroup(
+            c_1_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 90, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_1_0, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 180, -1, -1));
+
+        c_0_8.setOpaque(false);
+        c_0_8.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_8.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_8MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_8Layout = new javax.swing.GroupLayout(c_0_8);
+        c_0_8.setLayout(c_0_8Layout);
+        c_0_8Layout.setHorizontalGroup(
+            c_0_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_8Layout.setVerticalGroup(
+            c_0_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_8, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 100, -1, -1));
+
+        c_0_7.setOpaque(false);
+        c_0_7.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_7.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_7MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_7Layout = new javax.swing.GroupLayout(c_0_7);
+        c_0_7.setLayout(c_0_7Layout);
+        c_0_7Layout.setHorizontalGroup(
+            c_0_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_7Layout.setVerticalGroup(
+            c_0_7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_7, new org.netbeans.lib.awtextra.AbsoluteConstraints(820, 100, -1, -1));
+
+        c_0_6.setOpaque(false);
+        c_0_6.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_6.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_6MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_6Layout = new javax.swing.GroupLayout(c_0_6);
+        c_0_6.setLayout(c_0_6Layout);
+        c_0_6Layout.setHorizontalGroup(
+            c_0_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_6Layout.setVerticalGroup(
+            c_0_6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_6, new org.netbeans.lib.awtextra.AbsoluteConstraints(740, 100, -1, -1));
+
+        c_0_5.setOpaque(false);
+        c_0_5.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_5.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_5MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_5Layout = new javax.swing.GroupLayout(c_0_5);
+        c_0_5.setLayout(c_0_5Layout);
+        c_0_5Layout.setHorizontalGroup(
+            c_0_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_5Layout.setVerticalGroup(
+            c_0_5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_5, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 100, -1, -1));
+
+        c_0_4.setOpaque(false);
+        c_0_4.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_4.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_4MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_4Layout = new javax.swing.GroupLayout(c_0_4);
+        c_0_4.setLayout(c_0_4Layout);
+        c_0_4Layout.setHorizontalGroup(
+            c_0_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_4Layout.setVerticalGroup(
+            c_0_4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_4, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 100, -1, -1));
+
+        c_0_3.setOpaque(false);
+        c_0_3.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_3.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_3MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_3Layout = new javax.swing.GroupLayout(c_0_3);
+        c_0_3.setLayout(c_0_3Layout);
+        c_0_3Layout.setHorizontalGroup(
+            c_0_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_3Layout.setVerticalGroup(
+            c_0_3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_3, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 100, -1, -1));
+
+        c_0_2.setOpaque(false);
+        c_0_2.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_2MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_2Layout = new javax.swing.GroupLayout(c_0_2);
+        c_0_2.setLayout(c_0_2Layout);
+        c_0_2Layout.setHorizontalGroup(
+            c_0_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_2Layout.setVerticalGroup(
+            c_0_2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_2, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 100, -1, -1));
+
+        c_0_1.setOpaque(false);
+        c_0_1.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_1.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_1MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_1Layout = new javax.swing.GroupLayout(c_0_1);
+        c_0_1.setLayout(c_0_1Layout);
+        c_0_1Layout.setHorizontalGroup(
+            c_0_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_1Layout.setVerticalGroup(
+            c_0_1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 100, -1, -1));
+
+        c_0_0.setOpaque(false);
+        c_0_0.setPreferredSize(new java.awt.Dimension(75, 75));
+        c_0_0.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                c_0_0MouseClicked(evt);
+            }
+        });
+
+        javax.swing.GroupLayout c_0_0Layout = new javax.swing.GroupLayout(c_0_0);
+        c_0_0.setLayout(c_0_0Layout);
+        c_0_0Layout.setHorizontalGroup(
+            c_0_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+        c_0_0Layout.setVerticalGroup(
+            c_0_0Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 75, Short.MAX_VALUE)
+        );
+
+        getContentPane().add(c_0_0, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 100, -1, -1));
+
+        imagenFondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/background.jpg"))); // NOI18N
+        getContentPane().add(imagenFondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void c_0_1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_1MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_1MouseClicked
+
+    private void c_0_0MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_0MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_0MouseClicked
+
+    private void c_0_2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_2MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_2MouseClicked
+
+    private void c_0_3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_3MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_3MouseClicked
+
+    private void c_0_4MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_4MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_4MouseClicked
+
+    private void c_0_5MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_5MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_5MouseClicked
+
+    private void c_0_6MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_6MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_6MouseClicked
+
+    private void c_0_7MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_7MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_7MouseClicked
+
+    private void c_0_8MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_0_8MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_0_8MouseClicked
+
+    private void c_1_0MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_0MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_0MouseClicked
+
+    private void c_1_1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_1MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_1MouseClicked
+
+    private void c_1_2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_2MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_2MouseClicked
+
+    private void c_1_3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_3MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_3MouseClicked
+
+    private void c_1_4MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_4MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_4MouseClicked
+
+    private void c_1_5MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_5MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_5MouseClicked
+
+    private void c_1_6MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_6MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_6MouseClicked
+
+    private void c_1_7MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_7MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_7MouseClicked
+
+    private void c_1_8MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_1_8MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_1_8MouseClicked
+
+    private void c_2_0MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_0MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_0MouseClicked
+
+    private void c_2_1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_1MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_1MouseClicked
+
+    private void c_2_2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_2MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_2MouseClicked
+
+    private void c_2_3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_3MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_3MouseClicked
+
+    private void c_2_4MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_4MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_4MouseClicked
+
+    private void c_2_5MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_5MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_5MouseClicked
+
+    private void c_2_6MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_6MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_6MouseClicked
+
+    private void c_2_7MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_7MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_7MouseClicked
+
+    private void c_2_8MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_2_8MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_2_8MouseClicked
+
+    private void c_3_0MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_0MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_0MouseClicked
+
+    private void c_3_1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_1MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_1MouseClicked
+
+    private void c_3_2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_2MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_2MouseClicked
+
+    private void c_3_3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_3MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_3MouseClicked
+
+    private void c_3_4MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_4MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_4MouseClicked
+
+    private void c_3_5MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_5MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_5MouseClicked
+
+    private void c_3_6MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_6MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_6MouseClicked
+
+    private void c_3_7MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_7MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_7MouseClicked
+
+    private void c_3_8MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_3_8MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_3_8MouseClicked
+
+    private void c_4_0MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_0MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_0MouseClicked
+
+    private void c_4_1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_1MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_1MouseClicked
+
+    private void c_4_2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_2MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_2MouseClicked
+
+    private void c_4_3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_3MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_3MouseClicked
+
+    private void c_4_4MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_4MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_4MouseClicked
+
+    private void c_4_5MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_5MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_5MouseClicked
+
+    private void c_4_6MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_6MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_6MouseClicked
+
+    private void c_4_7MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_7MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_7MouseClicked
+
+    private void c_4_8MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_c_4_8MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_c_4_8MouseClicked
 
     /**
      * @param args the command line arguments
@@ -63,5 +1230,51 @@ public class Tablerodiseno extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JPanel c_0_0;
+    private javax.swing.JPanel c_0_1;
+    private javax.swing.JPanel c_0_2;
+    private javax.swing.JPanel c_0_3;
+    private javax.swing.JPanel c_0_4;
+    private javax.swing.JPanel c_0_5;
+    private javax.swing.JPanel c_0_6;
+    private javax.swing.JPanel c_0_7;
+    private javax.swing.JPanel c_0_8;
+    private javax.swing.JPanel c_1_0;
+    private javax.swing.JPanel c_1_1;
+    private javax.swing.JPanel c_1_2;
+    private javax.swing.JPanel c_1_3;
+    private javax.swing.JPanel c_1_4;
+    private javax.swing.JPanel c_1_5;
+    private javax.swing.JPanel c_1_6;
+    private javax.swing.JPanel c_1_7;
+    private javax.swing.JPanel c_1_8;
+    private javax.swing.JPanel c_2_0;
+    private javax.swing.JPanel c_2_1;
+    private javax.swing.JPanel c_2_2;
+    private javax.swing.JPanel c_2_3;
+    private javax.swing.JPanel c_2_4;
+    private javax.swing.JPanel c_2_5;
+    private javax.swing.JPanel c_2_6;
+    private javax.swing.JPanel c_2_7;
+    private javax.swing.JPanel c_2_8;
+    private javax.swing.JPanel c_3_0;
+    private javax.swing.JPanel c_3_1;
+    private javax.swing.JPanel c_3_2;
+    private javax.swing.JPanel c_3_3;
+    private javax.swing.JPanel c_3_4;
+    private javax.swing.JPanel c_3_5;
+    private javax.swing.JPanel c_3_6;
+    private javax.swing.JPanel c_3_7;
+    private javax.swing.JPanel c_3_8;
+    private javax.swing.JPanel c_4_0;
+    private javax.swing.JPanel c_4_1;
+    private javax.swing.JPanel c_4_2;
+    private javax.swing.JPanel c_4_3;
+    private javax.swing.JPanel c_4_4;
+    private javax.swing.JPanel c_4_5;
+    private javax.swing.JPanel c_4_6;
+    private javax.swing.JPanel c_4_7;
+    private javax.swing.JPanel c_4_8;
+    private javax.swing.JLabel imagenFondo;
     // End of variables declaration//GEN-END:variables
 }
