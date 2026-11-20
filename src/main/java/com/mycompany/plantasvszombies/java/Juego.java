@@ -7,7 +7,9 @@ public class Juego {
 
     private int soles;
     private boolean terminado;
+    private int ticks = 0;
     private Tablero tablero;
+    private Random random = new Random();
 
     public Juego() {
         this.soles = 150;
@@ -40,23 +42,33 @@ public class Juego {
     }
 
     public void actualizarJuego() {
+        ticks++;
+        if (ticks % 5 == 0) {
+            tablero.agregarZombie(generarZombie());
+            System.out.println("Zombies en juego: " + tablero.getZombies().size());
+        }
+        
         this.tablero.actualizar();
     }
 
     public Zombies generarZombie() {
-        Random random = new Random();
+        int fila = random.nextInt(tablero.getFilas());
         double numero = random.nextDouble();
 
         if (numero < 0.60) {
-            return new ZombieNormal(0, 8);
+            return new ZombieNormal(fila, 8);
         } else if (numero < 0.90) {
-            return new ZombieCaracono(0, 8);
+            return new ZombieCaracono(fila, 8);
         } else {
-            return new ZombieSaltador(0, 8);
+            return new ZombieSaltador(fila, 8);
         }
     }
 
     public boolean verificarVictoria() {
         return this.terminado;
+    }
+    
+    public Tablero getTablero(){
+        return this.tablero;
     }
 }

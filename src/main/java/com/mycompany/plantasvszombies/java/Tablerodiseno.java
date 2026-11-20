@@ -2,6 +2,8 @@
 package com.mycompany.plantasvszombies.java;
 
 public class Tablerodiseno extends javax.swing.JFrame {
+    private Juego juego;
+    private javax.swing.Timer timer;
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Tablerodiseno.class.getName());
 
@@ -10,6 +12,14 @@ public class Tablerodiseno extends javax.swing.JFrame {
      */
     public Tablerodiseno() {
         initComponents();
+        
+        juego = new Juego();
+        
+        timer = new javax.swing.Timer(1000, e -> {
+            juego.actualizarJuego();
+            // aquí luego: repintar();
+        });
+        timer.start();
     }
 
     /**

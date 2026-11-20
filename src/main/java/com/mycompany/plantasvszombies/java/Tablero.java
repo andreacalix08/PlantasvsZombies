@@ -55,5 +55,17 @@ public class Tablero {
     public void actualizar() {
         System.out.println("El tablero se actualiza");
     }
+    
+    public Plantas getPlanta(int fila, int col){
+        return plantas[fila][col];
+    }
+    
+    public int getFilas(){
+        return this.filas;
+    }
+    
+    public int getColumnas(){
+        return this.columnas;
+    }
 }
 
