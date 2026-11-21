@@ -12,14 +12,30 @@ public class Tablerodiseno extends javax.swing.JFrame {
      */
     public Tablerodiseno() {
         initComponents();
-        
+        // Aquí va el MouseAdapter
+        for (java.awt.Component componente : getContentPane().getComponents()) {
+            if (componente instanceof javax.swing.JPanel) {
+                componente.addMouseListener(new java.awt.event.MouseAdapter() {
+                    @Override
+                    public void mouseClicked(java.awt.event.MouseEvent evt) {
+                        detectarClick(evt);
+                    }
+                });
+            }
+        }
+
         juego = new Juego();
-        
+
         timer = new javax.swing.Timer(1000, e -> {
             juego.actualizarJuego();
-            // aquí luego: repintar();
         });
+
         timer.start();
+    } // IMPORTANTE: aquí termina el constructor
+
+    // Este método está fuera del constructor
+    private void detectarClick(java.awt.event.MouseEvent evt) {
+        System.out.println("Clic en: " + evt.getComponent().getName());
     }
 
     /**
