@@ -41,13 +41,16 @@ public class Tablerodiseno extends javax.swing.JFrame {
         zombieCaracono = cargarIcono("/images/zombieCaracono.png", 75, 90);
         zombieSaltador = cargarIcono("/images/zombieSaltador.png", 75, 90);
 
-        // Aquí va el MouseAdapter
-        for (java.awt.Component componente : getContentPane().getComponents()) {
-            if (componente instanceof javax.swing.JPanel) {
-                componente.addMouseListener(new java.awt.event.MouseAdapter() {
+        for (int i = 0; i < casillas.length; i++) {
+            for (int j = 0; j < casillas[i].length; j++) {
+
+                final int fila = i;
+                final int columna = j;
+
+                casillas[i][j].addMouseListener(new java.awt.event.MouseAdapter() {
                     @Override
                     public void mouseClicked(java.awt.event.MouseEvent evt) {
-                        detectarClick(evt);
+                        detectarClick(fila, columna);
                     }
                 });
             }
@@ -61,11 +64,14 @@ public class Tablerodiseno extends javax.swing.JFrame {
         });
 
         timer.start();
-    } // IMPORTANTE: aquí termina el constructor
+    }
 
-    // Este método está fuera del constructor
-    private void detectarClick(java.awt.event.MouseEvent evt) {
-        System.out.println("Clic en: " + evt.getComponent().getName());
+    private void detectarClick(int fila, int columna) {
+
+        System.out.println("Fila: " + fila);
+        System.out.println("Columna: " + columna);
+
+        System.out.println("Casilla seleccionada: c_" + fila + "_" + columna);
     }
 
     private javax.swing.ImageIcon iconoDe(Zombies z) {
@@ -110,6 +116,11 @@ public class Tablerodiseno extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        tarjetaGirasol = new javax.swing.JLabel();
+        tarjetaLanzaguisantes = new javax.swing.JLabel();
+        tarjetaNuez = new javax.swing.JLabel();
+        tarjetaCarnivora = new javax.swing.JLabel();
+        inventario = new javax.swing.JLabel();
         c_4_8 = new javax.swing.JPanel();
         c_4_7 = new javax.swing.JPanel();
         c_4_6 = new javax.swing.JPanel();
@@ -158,9 +169,43 @@ public class Tablerodiseno extends javax.swing.JFrame {
         imagenFondo = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setPreferredSize(new java.awt.Dimension(1400, 600));
         setSize(new java.awt.Dimension(1400, 600));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        tarjetaGirasol.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/tarjetaGirasol.png"))); // NOI18N
+        tarjetaGirasol.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tarjetaGirasolMouseClicked(evt);
+            }
+        });
+        getContentPane().add(tarjetaGirasol, new org.netbeans.lib.awtextra.AbsoluteConstraints(348, 15, 50, 70));
+
+        tarjetaLanzaguisantes.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/tarjetaLanzaguisantes.png"))); // NOI18N
+        tarjetaLanzaguisantes.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tarjetaLanzaguisantesMouseClicked(evt);
+            }
+        });
+        getContentPane().add(tarjetaLanzaguisantes, new org.netbeans.lib.awtextra.AbsoluteConstraints(408, 15, 50, 70));
+
+        tarjetaNuez.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/tarjetaNuez.png"))); // NOI18N
+        tarjetaNuez.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tarjetaNuezMouseClicked(evt);
+            }
+        });
+        getContentPane().add(tarjetaNuez, new org.netbeans.lib.awtextra.AbsoluteConstraints(468, 15, 50, 70));
+
+        tarjetaCarnivora.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/tarjetaPlantaCarnivora.png"))); // NOI18N
+        tarjetaCarnivora.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tarjetaCarnivoraMouseClicked(evt);
+            }
+        });
+        getContentPane().add(tarjetaCarnivora, new org.netbeans.lib.awtextra.AbsoluteConstraints(528, 15, 50, 70));
+
+        inventario.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/inventario.png"))); // NOI18N
+        getContentPane().add(inventario, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 8, 446, 87));
 
         c_4_8.setOpaque(false);
         c_4_8.setPreferredSize(new java.awt.Dimension(75, 90));
@@ -1293,6 +1338,22 @@ public class Tablerodiseno extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_c_4_8MouseClicked
 
+    private void tarjetaGirasolMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaGirasolMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_tarjetaGirasolMouseClicked
+
+    private void tarjetaLanzaguisantesMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaLanzaguisantesMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_tarjetaLanzaguisantesMouseClicked
+
+    private void tarjetaNuezMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaNuezMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_tarjetaNuezMouseClicked
+
+    private void tarjetaCarnivoraMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaCarnivoraMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_tarjetaCarnivoraMouseClicked
+
     /**
      * @param args the command line arguments
      */
@@ -1365,5 +1426,10 @@ public class Tablerodiseno extends javax.swing.JFrame {
     private javax.swing.JPanel c_4_7;
     private javax.swing.JPanel c_4_8;
     private javax.swing.JLabel imagenFondo;
+    private javax.swing.JLabel inventario;
+    private javax.swing.JLabel tarjetaCarnivora;
+    private javax.swing.JLabel tarjetaGirasol;
+    private javax.swing.JLabel tarjetaLanzaguisantes;
+    private javax.swing.JLabel tarjetaNuez;
     // End of variables declaration//GEN-END:variables
 }
