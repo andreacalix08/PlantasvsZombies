@@ -6,8 +6,8 @@ public class Girasol extends Plantas {
     private int tiempo;
     private int intervalo;
 
-    public Girasol(int v, int x, int y) {
-        super(v, 0, x, y, 50, 0, 0);
+    public Girasol(int x, int y) {
+        super(100, 0, x, y, 50, 5, 0);
         this.tiempo = 0;
         this.intervalo = 24;
     }
