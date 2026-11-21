@@ -4,6 +4,16 @@ package com.mycompany.plantasvszombies.java;
 public class Tablerodiseno extends javax.swing.JFrame {
     private Juego juego;
     private javax.swing.Timer timer;
+     private javax.swing.JPanel[][] casillas;
+    
+    private javax.swing.ImageIcon zombieNormal;
+    private javax.swing.ImageIcon zombieCaracono;
+    private javax.swing.ImageIcon zombieSaltador;
+    
+    private javax.swing.ImageIcon cargarIcono(String ruta, int ancho, int alto) {
+        java.awt.Image img = new javax.swing.ImageIcon(getClass().getResource(ruta)).getImage();
+        return new javax.swing.ImageIcon(img.getScaledInstance(ancho, alto, java.awt.Image.SCALE_SMOOTH));
+    }
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Tablerodiseno.class.getName());
 
@@ -13,13 +23,64 @@ public class Tablerodiseno extends javax.swing.JFrame {
     public Tablerodiseno() {
         initComponents();
         
+        casillas = new javax.swing.JPanel[][] {
+            {c_0_0, c_0_1, c_0_2, c_0_3, c_0_4, c_0_5, c_0_6, c_0_7, c_0_8},
+            {c_1_0, c_1_1, c_1_2, c_1_3, c_1_4, c_1_5, c_1_6, c_1_7, c_1_8},
+            {c_2_0, c_2_1, c_2_2, c_2_3, c_2_4, c_2_5, c_2_6, c_2_7, c_2_8},
+            {c_3_0, c_3_1, c_3_2, c_3_3, c_3_4, c_3_5, c_3_6, c_3_7, c_3_8},
+            {c_4_0, c_4_1, c_4_2, c_4_3, c_4_4, c_4_5, c_4_6, c_4_7, c_4_8}
+        };
+        
+        for (javax.swing.JPanel[] fila : casillas) {
+            for (javax.swing.JPanel p : fila) {
+                p.setLayout(new java.awt.BorderLayout());
+            }
+        }
+        
+        zombieNormal   = cargarIcono("/images/zombieNormal.png", 75, 90);
+        zombieCaracono = cargarIcono("/images/zombieCaracono.png", 75, 90);
+        zombieSaltador = cargarIcono("/images/zombieSaltador.png", 75, 90);
+        
         juego = new Juego();
         
         timer = new javax.swing.Timer(1000, e -> {
             juego.actualizarJuego();
-            // aquí luego: repintar();
+            repintar();
         });
         timer.start();
+    }
+
+    private javax.swing.ImageIcon iconoDe(Zombies z) {
+        if (z instanceof ZombieCaracono) {
+            return zombieCaracono;
+        }
+        if (z instanceof ZombieSaltador) {
+            return zombieSaltador;
+        }
+        return zombieNormal;
+    }
+    
+    private void repintar() {
+        // 1. limpiar todas las casillas
+        for (javax.swing.JPanel[] fila : casillas) {
+            for (javax.swing.JPanel p : fila) {
+                p.removeAll();
+            }
+        }
+
+        // 2. dibujar los zombies
+        for (Zombies z : juego.getTablero().getZombies()) {
+            javax.swing.JLabel etiqueta = new javax.swing.JLabel(iconoDe(z));
+            casillas[z.getPosicionX()][z.getPosicionY()].add(etiqueta);
+        }
+
+        // 3. refrescar la pantalla
+        for (javax.swing.JPanel[] fila : casillas) {
+            for (javax.swing.JPanel p : fila) {
+                p.revalidate();
+                p.repaint();
+            }
+        }
     }
 
     /**

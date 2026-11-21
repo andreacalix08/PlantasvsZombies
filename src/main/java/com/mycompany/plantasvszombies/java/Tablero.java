@@ -54,6 +54,9 @@ public class Tablero {
 
     public void actualizar() {
         System.out.println("El tablero se actualiza");
+        for (Zombies z : zombies){
+            z.avanzar();
+        }
     }
     
     public Plantas getPlanta(int fila, int col){
