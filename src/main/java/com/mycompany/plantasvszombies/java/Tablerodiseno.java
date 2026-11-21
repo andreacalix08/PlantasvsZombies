@@ -22,7 +22,7 @@ public class Tablerodiseno extends javax.swing.JFrame {
      */
     public Tablerodiseno() {
         initComponents();
-        
+
         casillas = new javax.swing.JPanel[][] {
             {c_0_0, c_0_1, c_0_2, c_0_3, c_0_4, c_0_5, c_0_6, c_0_7, c_0_8},
             {c_1_0, c_1_1, c_1_2, c_1_3, c_1_4, c_1_5, c_1_6, c_1_7, c_1_8},
@@ -40,14 +40,32 @@ public class Tablerodiseno extends javax.swing.JFrame {
         zombieNormal   = cargarIcono("/images/zombieNormal.png", 75, 90);
         zombieCaracono = cargarIcono("/images/zombieCaracono.png", 75, 90);
         zombieSaltador = cargarIcono("/images/zombieSaltador.png", 75, 90);
-        
+
+        // Aquí va el MouseAdapter
+        for (java.awt.Component componente : getContentPane().getComponents()) {
+            if (componente instanceof javax.swing.JPanel) {
+                componente.addMouseListener(new java.awt.event.MouseAdapter() {
+                    @Override
+                    public void mouseClicked(java.awt.event.MouseEvent evt) {
+                        detectarClick(evt);
+                    }
+                });
+            }
+        }
+
         juego = new Juego();
-        
+
         timer = new javax.swing.Timer(1000, e -> {
             juego.actualizarJuego();
             repintar();
         });
+
         timer.start();
+    } // IMPORTANTE: aquí termina el constructor
+
+    // Este método está fuera del constructor
+    private void detectarClick(java.awt.event.MouseEvent evt) {
+        System.out.println("Clic en: " + evt.getComponent().getName());
     }
 
     private javax.swing.ImageIcon iconoDe(Zombies z) {
