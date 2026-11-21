@@ -10,6 +10,8 @@ public class Juego {
     private int ticks = 0;
     private Tablero tablero;
     private Random random = new Random();
+    private static final int valorSol = 25;          
+    private static final int intervaloCielo = 10;    
 
     public Juego() {
         this.soles = 150;
@@ -43,6 +45,7 @@ public class Juego {
 
     public void actualizarJuego() {
         ticks++;
+        generarSoles();
         if (ticks % 5 == 0) {
             tablero.agregarZombie(generarZombie());
             System.out.println("Zombies en juego: " + tablero.getZombies().size());
@@ -70,5 +73,23 @@ public class Juego {
     
     public Tablero getTablero(){
         return this.tablero;
+    }
+    
+    private void generarSoles(){
+        if (ticks%intervaloCielo==0){
+            agregarSoles(valorSol);
+        }
+        for(int f=0;f<tablero.getFilas();f++){
+            for(int c=0;c<tablero.getColumnas();c++){
+                Plantas p=tablero.getPlanta(f,c);
+                if(p instanceof Girasol){
+                    Girasol g=(Girasol)p;
+                    g.actualizar();
+                    if(g.generarSol()){
+                        agregarSoles(valorSol);
+                    }
+                }
+            }
+        }
     }
 }
