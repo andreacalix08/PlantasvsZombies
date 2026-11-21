@@ -1,10 +1,6 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
- */
+
 package com.mycompany.plantasvszombies.java;
 
-<<<<<<< Updated upstream:src/main/java/com/mycompany/plantasvszombies/java/Tablerodiseno.java
 public class Tablerodiseno extends javax.swing.JFrame {
     private Juego juego;
     private javax.swing.Timer timer;
@@ -18,20 +14,13 @@ public class Tablerodiseno extends javax.swing.JFrame {
         java.awt.Image img = new javax.swing.ImageIcon(getClass().getResource(ruta)).getImage();
         return new javax.swing.ImageIcon(img.getScaledInstance(ancho, alto, java.awt.Image.SCALE_SMOOTH));
     }
-=======
-/**
- *
- * @author andre
- */
-public class VentanaJuego extends javax.swing.JFrame {
->>>>>>> Stashed changes:src/main/java/com/mycompany/plantasvszombies/java/VentanaJuego.java
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(VentanaJuego.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Tablerodiseno.class.getName());
 
     /**
-     * Creates new form VentanaJuego
+     * Creates new form Tablerodiseno
      */
-    public VentanaJuego() {
+    public Tablerodiseno() {
         initComponents();
 
         casillas = new javax.swing.JPanel[][] {
@@ -121,7 +110,6 @@ public class VentanaJuego extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-<<<<<<< Updated upstream:src/main/java/com/mycompany/plantasvszombies/java/Tablerodiseno.java
         c_4_8 = new javax.swing.JPanel();
         c_4_7 = new javax.swing.JPanel();
         c_4_6 = new javax.swing.JPanel();
@@ -191,32 +179,6 @@ public class VentanaJuego extends javax.swing.JFrame {
         c_4_8Layout.setVerticalGroup(
             c_4_8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGap(0, 90, Short.MAX_VALUE)
-=======
-        panelTablero = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
-
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-
-        panelTablero.setLayout(new java.awt.GridLayout(5, 9));
-
-        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/mycompany/plantasvszombies/java/fotos/background1.jpg"))); // NOI18N
-        jLabel1.setText(" ");
-
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addComponent(jLabel1)
-                .addGap(344, 344, 344)
-                .addComponent(panelTablero, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, Short.MAX_VALUE))
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(panelTablero, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-            .addComponent(jLabel1)
->>>>>>> Stashed changes:src/main/java/com/mycompany/plantasvszombies/java/VentanaJuego.java
         );
 
         getContentPane().add(c_4_8, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 480, -1, -1));
@@ -1353,11 +1315,10 @@ public class VentanaJuego extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new VentanaJuego().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new Tablerodiseno().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-<<<<<<< Updated upstream:src/main/java/com/mycompany/plantasvszombies/java/Tablerodiseno.java
     private javax.swing.JPanel c_0_0;
     private javax.swing.JPanel c_0_1;
     private javax.swing.JPanel c_0_2;
@@ -1404,9 +1365,5 @@ public class VentanaJuego extends javax.swing.JFrame {
     private javax.swing.JPanel c_4_7;
     private javax.swing.JPanel c_4_8;
     private javax.swing.JLabel imagenFondo;
-=======
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JPanel panelTablero;
->>>>>>> Stashed changes:src/main/java/com/mycompany/plantasvszombies/java/VentanaJuego.java
     // End of variables declaration//GEN-END:variables
 }
