@@ -11,11 +11,12 @@ public class Juego {
     private int ticks = 0;
     private Tablero tablero;
     private Random random = new Random();
+    private boolean victoria;
 
     private static final int valorSol = 25;
     private static final int intervaloCielo = 10;
+    private static final int duracionJuego = 10;
 
-    // Soles disponibles para recoger.
     private boolean[][] solesEnTablero;
 
     public Juego() {
@@ -62,11 +63,6 @@ public class Juego {
         return true;
     }
 
-    public void iniciarJuego() {
-        System.out.println("Iniciando Plantas vs Zombies");
-        System.out.println("Soles: " + soles);
-    }
-
     public void actualizarJuego() {
         if (terminado) {
             return;
@@ -86,6 +82,9 @@ public class Juego {
 
         if (tablero.hayDerrota()) {
             terminado = true;
+        } else if (ticks >= this.duracionJuego){
+            this.victoria = true;
+            this.terminado = true;
         }
     }
 
@@ -143,7 +142,7 @@ public class Juego {
     }
 
     public boolean verificarVictoria() {
-        return terminado;
+        return this.victoria;
     }
 
     public boolean estaTerminado() {

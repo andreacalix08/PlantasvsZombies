@@ -101,6 +101,25 @@ public class Tablerodiseno extends javax.swing.JFrame {
         timer = new javax.swing.Timer(1000, e -> {
             juego.actualizarJuego();
             repintar();
+            
+            if (juego.estaTerminado()){
+                timer.stop();
+                if (juego.verificarVictoria()) {
+                    javax.swing.JOptionPane.showMessageDialog(
+                        this,
+                        "¡Ganaste! Defendiste tu jardin.",
+                        "Victoria",
+                        javax.swing.JOptionPane.INFORMATION_MESSAGE
+                    );
+                } else {
+                    javax.swing.JOptionPane.showMessageDialog(
+                        this,
+                        "Los zombies comieron tu cerebro.",
+                        "Derrota",
+                        javax.swing.JOptionPane.ERROR_MESSAGE
+                    );
+                }
+            }
         });
 
         timer.start();
