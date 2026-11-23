@@ -19,7 +19,6 @@ public class Tablerodiseno extends javax.swing.JFrame {
     private String plantaSeleccionada = null;
     
     private javax.swing.JLabel contadorSoles;
-    private javax.swing.JLabel mensajeSeleccion;
     
     private java.util.List<javax.swing.JLabel> podadorasDibujadas = new java.util.ArrayList<>();
     
@@ -99,20 +98,6 @@ public class Tablerodiseno extends javax.swing.JFrame {
             0
         );
 
-        mensajeSeleccion = new javax.swing.JLabel("");
-
-        mensajeSeleccion.setForeground(java.awt.Color.WHITE);
-
-        mensajeSeleccion.setFont(
-            new java.awt.Font("Arial", java.awt.Font.BOLD, 13)
-        );
-
-        getContentPane().add(
-            mensajeSeleccion,
-            new org.netbeans.lib.awtextra.AbsoluteConstraints(780, 20, 350, 30),
-            0       
-        );
-
         timer = new javax.swing.Timer(1000, e -> {
             juego.actualizarJuego();
             repintar();
@@ -170,7 +155,6 @@ public class Tablerodiseno extends javax.swing.JFrame {
             );
 
             plantaSeleccionada = null;
-            mensajeSeleccion.setText("");
 
             repintar();
 
@@ -187,7 +171,6 @@ public class Tablerodiseno extends javax.swing.JFrame {
     
     private void seleccionarPlanta(String tipo) {
         plantaSeleccionada = tipo;
-        mensajeSeleccion.setText("Seleccionada: " + tipo);
     }
     
     private javax.swing.ImageIcon iconoDe(Zombies z) {
