@@ -76,8 +76,10 @@ public class Juego {
 
         generarSoles();
 
-        if (ticks % 5 == 0) {
-            tablero.agregarZombie(generarZombie());
+        if (ticks > 20){
+            if (ticks % 5 == 0) {
+                tablero.agregarZombie(generarZombie());
+            }
         }
 
         tablero.actualizar();

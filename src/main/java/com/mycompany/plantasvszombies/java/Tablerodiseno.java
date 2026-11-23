@@ -21,6 +21,8 @@ public class Tablerodiseno extends javax.swing.JFrame {
     private javax.swing.JLabel contadorSoles;
     private javax.swing.JLabel mensajeSeleccion;
     
+    private java.util.List<javax.swing.JLabel> podadorasDibujadas = new java.util.ArrayList<>();
+    
     private javax.swing.ImageIcon cargarIcono(String ruta, int ancho, int alto) {
         java.awt.Image img = new javax.swing.ImageIcon(getClass().getResource(ruta)).getImage();
         return new javax.swing.ImageIcon(img.getScaledInstance(ancho, alto, java.awt.Image.SCALE_SMOOTH));
@@ -57,7 +59,7 @@ public class Tablerodiseno extends javax.swing.JFrame {
         iconoNuez = cargarIcono("/images/nuez.png", 65, 70);
         iconoCarnivora = cargarIcono("/images/planta-carnivora.png", 65, 70);
         iconoSol = cargarIcono("/images/Sun_PvZ2.png", 40, 40);
-        iconoPodadora = cargarIcono("/images/podadora.png", 55, 55);
+        iconoPodadora = cargarIcono("/images/podadora.png", 55, 45);
 
 
         for (int i = 0; i < casillas.length; i++) {
@@ -241,6 +243,11 @@ public class Tablerodiseno extends javax.swing.JFrame {
     private void repintar() {
 
         Tablero tablero = juego.getTablero();
+        
+        for (javax.swing.JLabel l : podadorasDibujadas) {
+            getContentPane().remove(l);
+        }
+        podadorasDibujadas.clear();
 
         for (javax.swing.JPanel[] fila : casillas) {
             for (javax.swing.JPanel p : fila) {
@@ -296,14 +303,16 @@ public class Tablerodiseno extends javax.swing.JFrame {
         }
 
         for (int f = 0; f < 5; f++) {
-
             if (tablero.tienePodadora(f)) {
-                agregarImagen(
-                    casillas[f][0],
-                    iconoPodadora,
-                    0, 45, 55, 45,
-                    f, 0
+                javax.swing.JLabel podadora = new javax.swing.JLabel(iconoPodadora);
+                getContentPane().add(
+                    podadora,
+                    new org.netbeans.lib.awtextra.AbsoluteConstraints(
+                        200, casillas[f][0].getY() + 40, 55, 45
+                    ),
+                    0
                 );
+                podadorasDibujadas.add(podadora);
             }
         }
 
@@ -319,6 +328,9 @@ public class Tablerodiseno extends javax.swing.JFrame {
                 p.repaint();
             }
         }
+        
+        getContentPane().revalidate();
+        getContentPane().repaint();
     }
 
 
