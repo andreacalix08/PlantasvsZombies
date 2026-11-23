@@ -1,6 +1,7 @@
 
 package com.mycompany.plantasvszombies.java;
 
+
 import java.util.Random;
 
 public class Juego {
@@ -10,48 +11,80 @@ public class Juego {
     private int ticks = 0;
     private Tablero tablero;
     private Random random = new Random();
-    private static final int valorSol = 25;          
-    private static final int intervaloCielo = 10;    
+
+    private static final int valorSol = 25;
+    private static final int intervaloCielo = 10;
+
+    // Soles disponibles para recoger.
+    private boolean[][] solesEnTablero;
 
     public Juego() {
-        this.soles = 150;
-        this.terminado = false;
-        this.tablero = new Tablero(5, 9);
+        soles = 150;
+        terminado = false;
+        tablero = new Tablero(5, 9);
+        solesEnTablero = new boolean[5][9];
     }
 
     public int getSoles() {
-        return this.soles;
+        return soles;
     }
 
     public void agregarSoles(int cantidad) {
         if (cantidad > 0) {
-            this.soles += cantidad;
+            soles += cantidad;
         }
     }
 
     public boolean gastarSoles(int cantidad) {
-        if (cantidad >= 0 && this.soles >= cantidad) {
-            this.soles -= cantidad;
+        if (cantidad >= 0 && soles >= cantidad) {
+            soles -= cantidad;
             return true;
         }
-
         return false;
+    }
+
+    public boolean comprarPlanta(Plantas planta) {
+        if (terminado) {
+            return false;
+        }
+
+        int costo = planta.getCosto();
+
+        if (soles < costo) {
+            return false;
+        }
+
+        if (!tablero.colocarPlanta(planta)) {
+            return false;
+        }
+
+        gastarSoles(costo);
+        return true;
     }
 
     public void iniciarJuego() {
         System.out.println("Iniciando Plantas vs Zombies");
-        System.out.println("Soles disponibles: " + this.soles);
+        System.out.println("Soles: " + soles);
     }
 
     public void actualizarJuego() {
+        if (terminado) {
+            return;
+        }
+
         ticks++;
+
         generarSoles();
+
         if (ticks % 5 == 0) {
             tablero.agregarZombie(generarZombie());
-            System.out.println("Zombies en juego: " + tablero.getZombies().size());
         }
-        
-        this.tablero.actualizar();
+
+        tablero.actualizar();
+
+        if (tablero.hayDerrota()) {
+            terminado = true;
+        }
     }
 
     public Zombies generarZombie() {
@@ -67,29 +100,56 @@ public class Juego {
         }
     }
 
-    public boolean verificarVictoria() {
-        return this.terminado;
-    }
-    
-    public Tablero getTablero(){
-        return this.tablero;
-    }
-    
-    private void generarSoles(){
-        if (ticks%intervaloCielo==0){
-            agregarSoles(valorSol);
+    private void generarSoles() {
+        // Un sol del cielo cada 10 segundos.
+        if (ticks % intervaloCielo == 0) {
+            int fila = random.nextInt(5);
+            int columna = random.nextInt(9);
+
+            solesEnTablero[fila][columna] = true;
         }
-        for(int f=0;f<tablero.getFilas();f++){
-            for(int c=0;c<tablero.getColumnas();c++){
-                Plantas p=tablero.getPlanta(f,c);
-                if(p instanceof Girasol){
-                    Girasol g=(Girasol)p;
+
+        // Los girasoles generan soles cada 24 segundos.
+        for (int f = 0; f < tablero.getFilas(); f++) {
+            for (int c = 0; c < tablero.getColumnas(); c++) {
+                Plantas p = tablero.getPlanta(f, c);
+
+                if (p instanceof Girasol) {
+                    Girasol g = (Girasol) p;
                     g.actualizar();
-                    if(g.generarSol()){
-                        agregarSoles(valorSol);
+
+                    if (g.generarSol()) {
+                        solesEnTablero[f][c] = true;
                     }
                 }
             }
         }
     }
+
+    public boolean haySol(int fila, int columna) {
+        return solesEnTablero[fila][columna];
+    }
+
+    public boolean recogerSol(int fila, int columna) {
+        if (solesEnTablero[fila][columna]) {
+            solesEnTablero[fila][columna] = false;
+            agregarSoles(valorSol);
+            return true;
+        }
+
+        return false;
+    }
+
+    public boolean verificarVictoria() {
+        return terminado;
+    }
+
+    public boolean estaTerminado() {
+        return terminado;
+    }
+
+    public Tablero getTablero() {
+        return tablero;
+    }
 }
+

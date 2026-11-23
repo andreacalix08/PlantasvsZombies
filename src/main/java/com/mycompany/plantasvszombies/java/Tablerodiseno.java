@@ -9,6 +9,17 @@ public class Tablerodiseno extends javax.swing.JFrame {
     private javax.swing.ImageIcon zombieNormal;
     private javax.swing.ImageIcon zombieCaracono;
     private javax.swing.ImageIcon zombieSaltador;
+    private javax.swing.ImageIcon iconoGirasol;
+    private javax.swing.ImageIcon iconoLanzaguisantes;
+    private javax.swing.ImageIcon iconoNuez;
+    private javax.swing.ImageIcon iconoCarnivora;
+    private javax.swing.ImageIcon iconoSol;
+    private javax.swing.ImageIcon iconoPodadora;
+    
+    private String plantaSeleccionada = null;
+    
+    private javax.swing.JLabel contadorSoles;
+    private javax.swing.JLabel mensajeSeleccion;
     
     private javax.swing.ImageIcon cargarIcono(String ruta, int ancho, int alto) {
         java.awt.Image img = new javax.swing.ImageIcon(getClass().getResource(ruta)).getImage();
@@ -40,6 +51,14 @@ public class Tablerodiseno extends javax.swing.JFrame {
         zombieNormal   = cargarIcono("/images/zombieNormal.png", 75, 90);
         zombieCaracono = cargarIcono("/images/zombieCaracono.png", 75, 90);
         zombieSaltador = cargarIcono("/images/zombieSaltador.png", 75, 90);
+        
+        iconoGirasol = cargarIcono("/images/GirasolHD.png", 65, 70);
+        iconoLanzaguisantes = cargarIcono("/images/LanzaguisantesHD.png", 65, 70);
+        iconoNuez = cargarIcono("/images/tarjetaNuez.png", 65, 70);
+        iconoCarnivora = cargarIcono("/images/planta-carnivora.png", 65, 70);
+        iconoSol = cargarIcono("/images/Sun_PvZ2.png", 40, 40);
+        iconoPodadora = cargarIcono("/images/podadora.png", 55, 55);
+
 
         for (int i = 0; i < casillas.length; i++) {
             for (int j = 0; j < casillas[i].length; j++) {
@@ -57,6 +76,40 @@ public class Tablerodiseno extends javax.swing.JFrame {
         }
 
         juego = new Juego();
+        
+        contadorSoles = new javax.swing.JLabel("150");
+
+        contadorSoles.setFont(
+            new java.awt.Font("Arial", java.awt.Font.BOLD, 20)
+        );
+
+        contadorSoles.setForeground(java.awt.Color.BLACK);
+
+        contadorSoles.setHorizontalAlignment(
+            javax.swing.SwingConstants.CENTER
+        );
+
+        getContentPane().add(
+            contadorSoles,
+            new org.netbeans.lib.awtextra.AbsoluteConstraints(
+                289, 64, 75, 25
+            ),
+            0
+        );
+
+        mensajeSeleccion = new javax.swing.JLabel("");
+
+        mensajeSeleccion.setForeground(java.awt.Color.WHITE);
+
+        mensajeSeleccion.setFont(
+            new java.awt.Font("Arial", java.awt.Font.BOLD, 13)
+        );
+
+        getContentPane().add(
+            mensajeSeleccion,
+            new org.netbeans.lib.awtextra.AbsoluteConstraints(780, 20, 350, 30),
+            0       
+        );
 
         timer = new javax.swing.Timer(1000, e -> {
             juego.actualizarJuego();
@@ -66,14 +119,75 @@ public class Tablerodiseno extends javax.swing.JFrame {
         timer.start();
     }
 
+    
     private void detectarClick(int fila, int columna) {
 
-        System.out.println("Fila: " + fila);
-        System.out.println("Columna: " + columna);
+        if (juego.estaTerminado()) {
+            return;
+        }
 
-        System.out.println("Casilla seleccionada: c_" + fila + "_" + columna);
+        if (juego.recogerSol(fila, columna)) {
+            repintar();
+            return;
+        }
+
+        if (plantaSeleccionada == null) {
+            return;
+        }
+
+        Plantas nuevaPlanta = null;
+
+        switch (plantaSeleccionada) {
+
+            case "Girasol":
+                nuevaPlanta = new Girasol(fila, columna);
+                break;
+
+            case "Lanzaguisantes":
+                nuevaPlanta = new Lanzaguisantes(fila, columna);
+                break;
+
+            case "Nuez":
+                nuevaPlanta = new Nuez(fila, columna);
+                break;
+
+            case "Carnivora":
+                nuevaPlanta = new PlantaCarnivora(fila, columna);
+                break;
+        }
+
+        if (nuevaPlanta == null) {
+            return;
+        }
+
+        if (juego.comprarPlanta(nuevaPlanta)) {
+
+            System.out.println(
+                "Planta colocada en fila " + fila
+                + ", columna " + columna
+            );
+
+            plantaSeleccionada = null;
+            mensajeSeleccion.setText("");
+
+            repintar();
+
+        } else {
+
+            javax.swing.JOptionPane.showMessageDialog(
+                this,
+                "No tienes suficientes soles o la casilla está ocupada."
+            );
+        }
     }
 
+
+    
+    private void seleccionarPlanta(String tipo) {
+        plantaSeleccionada = tipo;
+        mensajeSeleccion.setText("Seleccionada: " + tipo);
+    }
+    
     private javax.swing.ImageIcon iconoDe(Zombies z) {
         if (z instanceof ZombieCaracono) {
             return zombieCaracono;
@@ -84,21 +198,121 @@ public class Tablerodiseno extends javax.swing.JFrame {
         return zombieNormal;
     }
     
+    private javax.swing.ImageIcon iconoDePlanta(Plantas p) {
+
+        if (p instanceof Girasol) {
+            return iconoGirasol;
+        }
+        if (p instanceof Lanzaguisantes) {
+            return iconoLanzaguisantes;
+        }
+        if (p instanceof Nuez) {
+            return iconoNuez;
+        }
+        if (p instanceof PlantaCarnivora) {
+            return iconoCarnivora;
+        }
+        return null;
+    }
+    
+    private void agregarImagen(
+            javax.swing.JPanel panel,
+            javax.swing.ImageIcon icono,
+            int x, int y,
+            int ancho, int alto,
+            int fila, int columna) {
+
+        javax.swing.JLabel etiqueta = new javax.swing.JLabel(icono);
+
+        etiqueta.setBounds(x, y, ancho, alto);
+
+        etiqueta.addMouseListener(new java.awt.event.MouseAdapter() {
+
+            @Override
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                detectarClick(fila, columna);
+            }
+        });
+
+        panel.add(etiqueta, 0);
+    }
+    
+    
     private void repintar() {
-        // 1. limpiar todas las casillas
+
+        Tablero tablero = juego.getTablero();
+
         for (javax.swing.JPanel[] fila : casillas) {
             for (javax.swing.JPanel p : fila) {
                 p.removeAll();
+                p.setLayout(null);
+                p.setOpaque(false);
             }
         }
 
-        // 2. dibujar los zombies
-        for (Zombies z : juego.getTablero().getZombies()) {
-            javax.swing.JLabel etiqueta = new javax.swing.JLabel(iconoDe(z));
-            casillas[z.getPosicionX()][z.getPosicionY()].add(etiqueta);
+        for (int f = 0; f < tablero.getFilas(); f++) {
+            for (int c = 0; c < tablero.getColumnas(); c++) {
+
+                Plantas planta = tablero.getPlanta(f, c);
+
+                if (planta != null) {
+                    agregarImagen(
+                        casillas[f][c],
+                        iconoDePlanta(planta),
+                        5, 10, 65, 70,
+                        f, c
+                    );
+                }
+            }
         }
 
-        // 3. refrescar la pantalla
+        for (Zombies z : tablero.getZombies()) {
+
+            int f = z.getPosicionX();
+            int c = z.getPosicionY();
+
+            if (f >= 0 && f < 5 && c >= 0 && c < 9) {
+                agregarImagen(
+                    casillas[f][c],
+                    iconoDe(z),
+                    10, 0, 65, 85,
+                    f, c
+                );
+            }
+        }
+
+        for (int f = 0; f < 5; f++) {
+            for (int c = 0; c < 9; c++) {
+
+                if (juego.haySol(f, c)) {
+                    agregarImagen(
+                        casillas[f][c],
+                        iconoSol,
+                        15, 5, 40, 40,
+                        f, c
+                    );
+                }
+            }
+        }
+
+        for (int f = 0; f < 5; f++) {
+
+            if (tablero.tienePodadora(f)) {
+                agregarImagen(
+                    casillas[f][0],
+                    iconoPodadora,
+                    0, 45, 55, 45,
+                    f, 0
+                );
+            }
+        }
+
+        if (contadorSoles != null) {
+            contadorSoles.setText(
+                String.valueOf(juego.getSoles())
+            );
+        }
+
         for (javax.swing.JPanel[] fila : casillas) {
             for (javax.swing.JPanel p : fila) {
                 p.revalidate();
@@ -106,6 +320,7 @@ public class Tablerodiseno extends javax.swing.JFrame {
             }
         }
     }
+
 
     /**
      * This method is called from within the constructor to initialize the form.
@@ -1339,19 +1554,19 @@ public class Tablerodiseno extends javax.swing.JFrame {
     }//GEN-LAST:event_c_4_8MouseClicked
 
     private void tarjetaGirasolMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaGirasolMouseClicked
-        // TODO add your handling code here:
+        seleccionarPlanta("Girasol");
     }//GEN-LAST:event_tarjetaGirasolMouseClicked
 
     private void tarjetaLanzaguisantesMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaLanzaguisantesMouseClicked
-        // TODO add your handling code here:
+        seleccionarPlanta("Lanzaguisantes");
     }//GEN-LAST:event_tarjetaLanzaguisantesMouseClicked
 
     private void tarjetaNuezMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaNuezMouseClicked
-        // TODO add your handling code here:
+        seleccionarPlanta("Nuez");
     }//GEN-LAST:event_tarjetaNuezMouseClicked
 
     private void tarjetaCarnivoraMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tarjetaCarnivoraMouseClicked
-        // TODO add your handling code here:
+        seleccionarPlanta("Carnivora");
     }//GEN-LAST:event_tarjetaCarnivoraMouseClicked
 
     /**
