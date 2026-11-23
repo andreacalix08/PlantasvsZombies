@@ -54,7 +54,7 @@ public class Tablerodiseno extends javax.swing.JFrame {
         
         iconoGirasol = cargarIcono("/images/GirasolHD.png", 65, 70);
         iconoLanzaguisantes = cargarIcono("/images/LanzaguisantesHD.png", 65, 70);
-        iconoNuez = cargarIcono("/images/tarjetaNuez.png", 65, 70);
+        iconoNuez = cargarIcono("/images/nuez.png", 65, 70);
         iconoCarnivora = cargarIcono("/images/planta-carnivora.png", 65, 70);
         iconoSol = cargarIcono("/images/Sun_PvZ2.png", 40, 40);
         iconoPodadora = cargarIcono("/images/podadora.png", 55, 55);
@@ -92,7 +92,7 @@ public class Tablerodiseno extends javax.swing.JFrame {
         getContentPane().add(
             contadorSoles,
             new org.netbeans.lib.awtextra.AbsoluteConstraints(
-                289, 64, 75, 25
+                260, 67, 75, 25
             ),
             0
         );
