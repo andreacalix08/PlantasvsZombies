@@ -15,7 +15,7 @@ public class Juego {
 
     private static final int valorSol = 25;
     private static final int intervaloCielo = 10;
-    private static final int duracionJuego = 120;
+    private static final int duracionJuego = 180;
 
     private boolean[][] solesEnTablero;
 
@@ -72,8 +72,9 @@ public class Juego {
 
         generarSoles();
 
-        if (ticks > 20){
-            if (ticks % 5 == 0) {
+        if (ticks > 30) {
+            int intervalo = (ticks < 70) ? 10 : 6;
+            if (ticks % intervalo == 0) {
                 tablero.agregarZombie(generarZombie());
             }
         }

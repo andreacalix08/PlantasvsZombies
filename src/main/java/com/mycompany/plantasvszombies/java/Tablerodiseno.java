@@ -168,11 +168,6 @@ public class Tablerodiseno extends javax.swing.JFrame {
 
         if (juego.comprarPlanta(nuevaPlanta)) {
 
-            System.out.println(
-                "Planta colocada en fila " + fila
-                + ", columna " + columna
-            );
-
             plantaSeleccionada = null;
 
             repintar();

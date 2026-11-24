@@ -7,7 +7,7 @@ public class ZombieSaltador extends Zombies {
     private int alcance;
 
     public ZombieSaltador(int x, int y) {
-        super(100, 20, x, y, 0.7, 0.10);
+        super(100, 10, x, y, 0.7, 0.10);
         this.alcance = 2;
     }
     
