@@ -16,7 +16,6 @@ public class ZombieSaltador extends Zombies {
     }
 
     public void saltar() {
-        System.out.println("El Zombie Saltador salta " + this.alcance + " casillas");
         this.setPosicionY(Math.max(0, getPosicionY() - alcance));
         this.haSaltado = true;
     }

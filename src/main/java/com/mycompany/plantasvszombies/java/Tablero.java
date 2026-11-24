@@ -237,10 +237,6 @@ public class Tablero {
             }
         }
 
-        System.out.println(
-            "Podadora activada en fila " + fila
-        );
-
         return true;
     }
 }

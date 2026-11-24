@@ -92,8 +92,6 @@ public class Juego {
         int fila = random.nextInt(tablero.getFilas());
         double numero = random.nextDouble();
 
-        if (true) return new ZombieSaltador(fila, 8);
-        
         if (numero < 0.60) {
             return new ZombieNormal(fila, 8);
         } else if (numero < 0.90) {

@@ -27,9 +27,7 @@ public abstract class Zombies extends Entidad {
         this.probabilidad = p;
     }
 
-    public void avanzar() {
-        System.out.println("El zombie avanza");
-        
+    public void avanzar() {        
         this.progreso = this.progreso + this.velocidad;
         if(this.getPosicionY() != 0){
             if(this.progreso >= 1){

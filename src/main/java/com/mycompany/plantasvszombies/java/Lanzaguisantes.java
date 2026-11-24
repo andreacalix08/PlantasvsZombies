@@ -7,7 +7,5 @@ public class Lanzaguisantes extends Plantas {
         super(100, 20, x, y, 100, 2, 9);
     }
 
-    public void disparar() {
-        System.out.println("El Lanzaguisantes dispara un guisante");
-    }
+    public void disparar() {}
 }

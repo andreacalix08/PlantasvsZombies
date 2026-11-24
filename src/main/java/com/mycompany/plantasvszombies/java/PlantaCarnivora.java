@@ -7,7 +7,5 @@ public class PlantaCarnivora extends Plantas {
         super(100, 100, x, y, 150, 5, 1);
     }
 
-    public void comer() {
-        System.out.println("La Planta Carnivora se come un zombie");
-    }
+    public void comer() {}
 }
