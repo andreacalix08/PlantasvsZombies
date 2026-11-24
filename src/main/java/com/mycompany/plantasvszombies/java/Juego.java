@@ -15,7 +15,7 @@ public class Juego {
 
     private static final int valorSol = 25;
     private static final int intervaloCielo = 10;
-    private static final int duracionJuego = 10;
+    private static final int duracionJuego = 120;
 
     private boolean[][] solesEnTablero;
 
@@ -92,6 +92,8 @@ public class Juego {
         int fila = random.nextInt(tablero.getFilas());
         double numero = random.nextDouble();
 
+        if (true) return new ZombieSaltador(fila, 8);
+        
         if (numero < 0.60) {
             return new ZombieNormal(fila, 8);
         } else if (numero < 0.90) {

@@ -180,6 +180,16 @@ public class Tablero {
                 }
                 continue;
             }
+            
+            if (z instanceof ZombieSaltador saltador) {
+                if (saltador.getHaSaltado() == false){
+                    if (c > 0 && plantas[f][c - 1] != null){
+                        saltador.saltar();
+                        continue;
+                    }
+                }
+                
+            }
 
             Plantas objetivo = plantas[f][c];
 
